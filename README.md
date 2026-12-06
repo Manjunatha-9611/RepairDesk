@@ -67,8 +67,6 @@ flowchart LR
 
 ![RepairDesk Database Schema](./docs/er-diagram.png)
 
-> **💡 Tip:** Save your ER diagram image inside your repository (for example, at `docs/er-diagram.png`) so GitHub renders it automatically in the README.
-
 ### Schema Highlights
 * **`customer` ➔ `devices` ➔ `repair_request`**: One-to-many hierarchy connecting customers to their devices and service tickets.
 * **`employees` ➔ `repair_request`**: Tracks the technician assigned to each repair job.
