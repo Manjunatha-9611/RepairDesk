@@ -65,7 +65,7 @@ flowchart LR
 
 ## 🗄️ Database Architecture (ER Diagram)
 
-![RepairDesk Database Schema](./docs/er-diagram.png)
+![RepairDesk Database Schema](./docs/er-diagram.jpeg)
 
 ### Schema Highlights
 * **`customer` ➔ `devices` ➔ `repair_request`**: One-to-many hierarchy connecting customers to their devices and service tickets.
