@@ -2,11 +2,11 @@ package com.repairdesk.v1.entity;
 
 import java.time.LocalDateTime;
 
+
 import org.hibernate.annotations.CreationTimestamp;
 
 import com.repairdesk.v1.enums.PaymentMethod;
 import com.repairdesk.v1.enums.PaymentStatus;
-import com.repairdesk.v1.enums.RepairStatus;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
